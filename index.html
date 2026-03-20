@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyen Nam Hai | AI Research Engineer</title>
+  <meta name="description" content="PhD applicant portfolio of Nguyen Nam Hai — AI Research Engineer specializing in Computer Vision & Generative Models. First-author Q1 journal papers, VietFuture National Award winner." />
+  <meta property="og:title" content="Nguyen Nam Hai | AI Research Portfolio" />
+  <meta property="og:description" content="Computer Vision & Generative AI Researcher | 2× Q1 papers | VietFuture National Award" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">NNH<span class="accent">.</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="particles" id="particles"></div>
+      <div class="hero-gradient"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-label">PhD Applicant · AI Research Engineer</p>
+      <h1 class="hero-name">Nguyen Nam Hai</h1>
+      <p class="hero-sub">
+        <span class="typed-prefix">Researching </span>
+        <span id="typed-text" class="typed-text"></span>
+        <span class="typed-cursor">|</span>
+      </p>
+      <p class="hero-affiliation">
+        Posts &amp; Telecommunications Institute of Technology (PTIT) &nbsp;·&nbsp; NAVER AI Lab
+      </p>
+      <div class="hero-links">
+        <a href="mailto:namhai1810k2003@gmail.com" class="hero-link" id="link-email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          Email
+        </a>
+        <a href="https://www.linkedin.com/in/namhai1810/" target="_blank" rel="noopener" class="hero-link" id="link-linkedin">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          <span></span>LinkedIn</span>
+        </a>
+        <a href="https://arxiv.org/search/?query=Nguyen+Nam+Hai&searchtype=author" target="_blank" rel="noopener" class="hero-link" id="link-arxiv">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+          <span>arXiv</span>
+        </a>
+        <a href="https://scholar.google.com/citations?view_op=search_authors&mauthors=Nguyen+Nam+Hai+PTIT" target="_blank" rel="noopener" class="hero-link" id="link-scholar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          <span>Scholar</span>
+        </a>
+        <a href="assets/CV_Nguyen_Nam_Hai.pdf" download class="btn-primary" id="link-cv">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download CV
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="4">0</span>
+          <span class="stat-label">Publications</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="2">0</span>
+          <span class="stat-label">Q1 Journals</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">3.5</span>
+          <span class="stat-label">GPA / 4.0</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="3">0</span>
+          <span class="stat-label">Major Awards</span>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </a>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      <div class="about-grid">
+        <div class="about-photo reveal">
+          <div class="photo-frame">
+            <img src="assets/main.png" alt="Nguyen Nam Hai — AI Research Engineer" />
+          </div>
+          <div class="photo-badge">
+            <span>PTIT · NAVER AI Lab</span>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p class="about-lead">
+            I am an AI Research Engineer at Rikkeisoft and a Research Student at the PTIT NAVER AI Lab, specializing in <strong>Human-Centric Computer Vision</strong> and <strong>Generative Models</strong> for real-time multimodal systems.
+          </p>
+          <p>
+            My research sits at the intersection of deep learning and real-world impact — from building emotion-aware classroom monitoring systems published in a <strong>Q1 Elsevier journal (IF ≈ 30.1)</strong>, to engineering production-grade AI pipelines that serve thousands of users daily.
+          </p>
+          <p>
+            I am passionate about advancing the frontiers of computer vision with practical applications in education, cultural heritage, and human–computer interaction. I am actively seeking a PhD position to pursue this vision in a world-class research environment.
+          </p>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-label">Institution</span>
+              <span class="info-value">PTIT, Hanoi, Vietnam</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Degree</span>
+              <span class="info-value">B.Sc. Information Technology (Sep 2021 – Mar 2026)</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">GPA</span>
+              <span class="info-value">3.5 / 4.0 (peak semester: 3.7 / 4.0)</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Research Lab</span>
+              <span class="info-value">PTIT NAVER AI Lab (Jan 2023 – Present)</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Upcoming</span>
+              <span class="info-value">Research Scholarship — Ruhr University Bochum, Germany (Sep 2026)</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Supervisor</span>
+              <span class="info-value"><a href="https://scholar.google.com/citations?hl=en&user=wXkxRzwAAAAJ" target="_blank" class="accent">Dr. Cong Tran</a>, PTIT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RESEARCH INTERESTS ========== -->
+  <section id="research" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title reveal">Research Interests</h2>
+      <p class="section-subtitle reveal">My work spans the following areas of AI and Computer Vision</p>
+      <div class="research-grid">
+        <div class="research-card reveal">
+          <div class="research-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
+          </div>
+          <h3>Human-Centric CV</h3>
+          <p>Emotion recognition, face replacement via NeRF, multi-camera identity verification, and real-time human activity understanding at scale.</p>
+          <div class="research-tags">
+            <span>NeRF</span><span>Face Recognition</span><span>Emotion AI</span>
+          </div>
+        </div>
+        <div class="research-card reveal">
+          <div class="research-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 0 1 10 10c0 5.52-4.48 10-10 10S2 17.52 2 12"/><path d="m2 2 20 20"/><path d="M8.5 8.5c-.83 1.17-.83 3.83 0 5"/><path d="M15.5 8.5c.83 1.17.83 3.83 0 5"/></svg>
+          </div>
+          <h3>Generative Models</h3>
+          <p>Diffusion models and GANs for cultural heritage preservation, virtual try-on, and controllable image synthesis with semantic fidelity.</p>
+          <div class="research-tags">
+            <span>Diffusion Models</span><span>GANs</span><span>DreamO</span>
+          </div>
+        </div>
+        <div class="research-card reveal">
+          <div class="research-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/><path d="M7 8h.01M11 8h6M7 12h2m4 0h3"/></svg>
+          </div>
+          <h3>Multimodal AI Systems</h3>
+          <p>End-to-end pipelines combining vision, speech (Whisper/TTS), and language models for low-latency human–AI interaction and classroom analytics.</p>
+          <div class="research-tags">
+            <span>LLMs</span><span>ASR/TTS</span><span>RAG</span>
+          </div>
+        </div>
+        <div class="research-card reveal">
+          <div class="research-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22V12M12 12 5 8M12 12l7-4M5 8V4l7 4 7-4v4M5 8l7 4"/></svg>
+          </div>
+          <h3>IoT & Edge AI</h3>
+          <p>Deploying computer vision models on resource-constrained hardware for real-time monitoring, with focus on optimization and system-level efficiency.</p>
+          <div class="research-tags">
+            <span>YOLO</span><span>Model Pruning</span><span>TensorRT</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PUBLICATIONS ========== -->
+  <section id="publications" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Publications</h2>
+      <p class="section-subtitle reveal">Peer-reviewed research contributions</p>
+
+      <div class="pub-list">
+
+        <!-- Paper 1 -->
+        <div class="pub-card reveal">
+          <div class="pub-meta">
+            <span class="pub-badge q1">Q1 Journal</span>
+            <span class="pub-status under-review">Under Review · Rev. 3 · 2026</span>
+          </div>
+          <h3 class="pub-title">Emotion-Aware Classroom Quality Assessment Leveraging IoT-Based Real-Time Student Monitoring</h3>
+          <p class="pub-authors"><strong>H. N. Nguyen</strong>, H. Dao, H. Nguyen, N. Vu, C. Tran</p>
+          <p class="pub-venue">
+            <em>Computers &amp; Education: Artificial Intelligence</em>, Elsevier
+            <span class="pub-if">Impact Factor ≈ 30.1</span>
+          </p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2603.16719" target="_blank" rel="noopener" class="pub-link arxiv-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+              arXiv: 2603.16719
+            </a>
+            <span class="pub-role">First Author</span>
+          </div>
+        </div>
+
+        <!-- Paper 2 -->
+        <div class="pub-card reveal">
+          <div class="pub-meta">
+            <span class="pub-badge q1">Q1 Journal</span>
+            <span class="pub-status under-review">Under Review · Rev. 1 · 2026</span>
+          </div>
+          <h3 class="pub-title">LiveNeRF: Efficient Face Replacement Through Neural Radiance Fields Integration</h3>
+          <p class="pub-authors">Tung Vu, <strong>H. N. Nguyen</strong>, C. Tran</p>
+          <p class="pub-venue">
+            <em>Computer Vision and Image Understanding</em>, Elsevier
+            <span class="pub-if">Impact Factor 3.5</span>
+          </p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2511.07552" target="_blank" rel="noopener" class="pub-link arxiv-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+              arXiv: 2511.07552
+            </a>
+            <span class="pub-role">Co-First Author</span>
+          </div>
+        </div>
+
+        <!-- Paper 3 -->
+        <div class="pub-card reveal">
+          <div class="pub-meta">
+            <span class="pub-badge conference">Conference</span>
+            <span class="pub-status accepted">Accepted · SOICT 2025</span>
+          </div>
+          <h3 class="pub-title">Synthesizing Cultural Heritage: An End-to-End System for Designing Jewelry with Vietnamese Hue Imperial Motifs</h3>
+          <p class="pub-authors"><strong>H. N. Nguyen</strong>, H. T. Dao, B. D. Mai, H. H. Hoang, C. Tran</p>
+          <p class="pub-venue">
+            <em>14th International Symposium on Information and Communication Technology (SOICT 2025)</em>, Springer
+          </p>
+          <div class="pub-links">
+            <span class="pub-role">First Author</span>
+          </div>
+        </div>
+
+        <!-- Paper 4 -->
+        <div class="pub-card reveal">
+          <div class="pub-meta">
+            <span class="pub-badge conference">Conference</span>
+            <span class="pub-status accepted">Accepted · SOICT 2024</span>
+          </div>
+          <h3 class="pub-title">Real-Time Multi-face Emotion Recognition in Classroom</h3>
+          <p class="pub-authors">U. T. Vuong, <strong>H. N. Nguyen</strong>, H. T. Dao, H. V. Nguyen, C. Tran</p>
+          <p class="pub-venue">
+            <em>13th International Symposium on Information and Communication Technology (SOICT 2024)</em>, CCIS, Springer
+          </p>
+          <div class="pub-links">
+            <a href="https://link.springer.com" target="_blank" rel="noopener" class="pub-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              Springer Link
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE ========== -->
+  <section id="experience" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title reveal">Experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>AI Engineer (Full-time &amp; Part-time)</h3>
+                <p class="timeline-org">Rikkeisoft · Hanoi, Vietnam</p>
+              </div>
+              <span class="timeline-date">Mar 2024 – Present</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Optimized facial attribute synthesis (virtual try-on) system: <strong>50% latency reduction</strong> (10s→5s), throughput +3 RPS.</li>
+              <li>Fine-tuned YOLO on thermal imaging: precision 70%→<strong>90%</strong>, inference 500ms→<strong>157ms</strong> (3× faster).</li>
+              <li>Built automated retail checkout via zero-shot segmentation: <strong>98% accuracy</strong>, 250ms end-to-end latency.</li>
+              <li>Developed human–AI interaction system (Whisper + LLMs): <strong>87% AUC</strong>, 0.5s real-time response.</li>
+              <li>Designed multi-camera distributed vision for identity verification: <strong>85% accuracy</strong> in high-traffic retail.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>PyTorch</span><span>YOLO</span><span>FastAPI</span><span>Docker</span><span>Diffusion Models</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Research Student</h3>
+                <p class="timeline-org">PTIT NAVER AI Lab · Hanoi, Vietnam</p>
+              </div>
+              <span class="timeline-date">Jan 2023 – Present</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Contributing to research in Computer Vision and Deep Learning under supervision of <strong><a href="https://scholar.google.com/citations?hl=en&user=wXkxRzwAAAAJ" target="_blank" class="accent"></a>Dr. Cong Tran</a></strong>.</li>
+              <li>Co-authored 4 publications (2 Q1 journals under review, 2 accepted conference papers).</li>
+              <li>Teaching Assistant for NAVER AI with Python course — recognized with a dedicated TA certificate.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Research</span><span>NeRF</span><span>Generative Models</span><span>Teaching</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>AI Engineer Intern — Best Graduate</h3>
+                <p class="timeline-org">Rikkei Young Talent Program (Gen 1) · Rikkeisoft</p>
+              </div>
+              <span class="timeline-date">2023</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Ranked <strong>#1 (Top Graduate)</strong> among the inaugural cohort of the Rikkei Young Talent Program.</li>
+              <li>Engineered an automated ID extraction pipeline with custom corner detection: <strong>95% mAP</strong>, 90% system accuracy.</li>
+              <li>Optimized inference to <strong>2s/request</strong> via pre-processing scripts and model pruning for production deployment.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Computer Vision</span><span>Model Optimization</span><span>Production AI</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AWARDS ========== -->
+  <section id="awards" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Awards &amp; Honors</h2>
+      <p class="section-subtitle reveal">Recognition at national and international levels</p>
+      <div class="awards-grid">
+
+        <div class="award-card reveal award-featured">
+          <div class="award-icon">🏆</div>
+          <div class="award-content">
+            <span class="award-date">2026–2027 (planned)</span>
+            <h3>Research Scholarship — Visiting Research Student</h3>
+            <p class="award-issuer">Ruhr University Bochum, Germany · <a href="https://scholar.google.com/citations?user=o1Ap0TEAAAAJ&hl=en" target="_blank" class="accent">Prof. Tarik Taleb</a></p>
+            <p>6-month research scholarship awarded following an invited presentation with the research group. Focus on advanced AI systems and network intelligence. Planned Sep 2026 – Feb 2027.</p>
+          </div>
+        </div>
+
+        <div class="award-card reveal">
+          <div class="award-icon">🥇</div>
+          <div class="award-content">
+            <span class="award-date">Nov 2023</span>
+            <h3>National Winner — VietFuture Award</h3>
+            <p class="award-issuer">VINASA (Vietnam Software &amp; IT Services Association)</p>
+            <p>Developed an AI solution integrating OpenAI API into DauThau.info for automated procurement data extraction. Awarded <strong>60,000,000 VND</strong> prize at the National Final.</p>
+          </div>
+        </div>
+
+        <div class="award-card reveal">
+          <div class="award-icon">🎓</div>
+          <div class="award-content">
+            <span class="award-date">Aug 2023</span>
+            <h3>"The Best Graduate" — Rikkei Young Talent Program Gen 1</h3>
+            <p class="award-issuer">RIKKEI AI (Rikkeisoft)</p>
+            <p>Ranked <strong>#1</strong> among the inaugural cohort. Designed a corner-detection-based ID pipeline achieving 95% mAP and 90% overall system accuracy.</p>
+          </div>
+        </div>
+
+        <div class="award-card reveal">
+          <div class="award-icon">⭐</div>
+          <div class="award-content">
+            <span class="award-date">2025</span>
+            <h3>Top 10 Outstanding Graduation Thesis</h3>
+            <p class="award-issuer">Faculty of IT1, Posts &amp; Telecommunications Institute of Technology</p>
+            <p>Selected for one of the top 10 most outstanding graduation projects for technical depth and research contribution in AI &amp; Data Science.</p>
+          </div>
+        </div>
+
+        <div class="award-card reveal">
+          <div class="award-icon">📖</div>
+          <div class="award-content">
+            <span class="award-date">2023</span>
+            <h3>Academic Excellence Scholarship</h3>
+            <p class="award-issuer">Posts &amp; Telecommunications Institute of Technology</p>
+            <p>Awarded for achieving a semester GPA of <strong>3.7/4.0</strong> (Semester 2, Fall 2023).</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICATIONS ========== -->
+  <section id="certifications" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title reveal">Certifications</h2>
+      <p class="section-subtitle reveal">Click any certificate to view full size</p>
+      <div class="cert-grid">
+        <div class="cert-item reveal" data-img="assets/best_graduate.jpg" data-title="Best Graduate — Rikkei Young Talent Gen 1 (2023)">
+          <img src="assets/best_graduate.jpg" alt="Best Graduate Certificate — Rikkei Young Talent Gen 1" loading="lazy" />
+          <div class="cert-overlay">
+            <p>Best Graduate · Rikkei Young Talent Gen 1</p>
+          </div>
+        </div>
+        <div class="cert-item reveal" data-img="assets/naver_ai.jpg" data-title="NAVER AI with Python Certificate (2023)">
+          <img src="assets/naver_ai.jpg" alt="NAVER AI Certificate" loading="lazy" />
+          <div class="cert-overlay">
+            <p>NAVER AI with Python Certificate</p>
+          </div>
+        </div>
+        <div class="cert-item reveal" data-img="assets/samsung_ai.jpg" data-title="Samsung AI with Python Certificate (2022)">
+          <img src="assets/samsung_ai.jpg" alt="Samsung AI with Python Certificate" loading="lazy" />
+          <div class="cert-overlay">
+            <p>Samsung AI with Python Certificate</p>
+          </div>
+        </div>
+        <div class="cert-item reveal" data-img="assets/samsung_algo.jpg" data-title="Samsung Applications of Algorithm Certificate (2022)">
+          <img src="assets/samsung_algo.jpg" alt="Samsung Algorithm Certificate" loading="lazy" />
+          <div class="cert-overlay">
+            <p>Samsung Applications of Algorithm</p>
+          </div>
+        </div>
+        <div class="cert-item reveal" data-img="assets/soict2025.jpg" data-title="SOICT 2025 — Paper Poster Presentation">
+          <img src="assets/soict2025.jpg" alt="SOICT 2025 Conference Paper" loading="lazy" />
+          <div class="cert-overlay">
+            <p>SOICT 2025 — Conference Paper Poster</p>
+          </div>
+        </div>
+        <div class="cert-item reveal" data-img="assets/vietfuture.jpg" data-title="VietFuture Award 2023 — National Winner (60M VND)">
+          <img src="assets/vietfuture.jpg" alt="VietFuture Award 2023" loading="lazy" />
+          <div class="cert-overlay">
+            <p>VietFuture National Award 2023</p>
+          </div>
+        </div>
+        <div class="cert-item reveal" data-img="assets/top10.jpg" data-title="Top 10 Outstanding Graduation Thesis — PTIT">
+          <img src="assets/top10.jpg" alt="Top 10 Outstanding Graduation Thesis" loading="lazy" />
+          <div class="cert-overlay">
+            <p>Top 10 Outstanding Graduation Thesis · PTIT</p>
+          </div>
+        </div>
+        <div class="cert-item reveal" data-img="assets/tutor_naver.jpg" data-title="NAVER Teaching Assistant Certificate">
+          <img src="assets/tutor_naver.jpg" alt="NAVER Teaching Assistant Certificate" loading="lazy" />
+          <div class="cert-overlay">
+            <p>NAVER AI Teaching Assistant Certificate</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            Programming
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag primary">Python</span>
+            <span class="skill-tag primary">Bash</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>
+            AI / ML Frameworks
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag primary">PyTorch</span>
+            <span class="skill-tag primary">TensorFlow</span>
+            <span class="skill-tag">OpenCV</span>
+            <span class="skill-tag">Transformers (HuggingFace)</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 0 1 10 10c0 5.52-4.48 10-10 10S2 17.52 2 12"/><path d="m2 2 20 20"/></svg>
+            Research Specialization
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag highlight">NeRF</span>
+            <span class="skill-tag highlight">GANs</span>
+            <span class="skill-tag highlight">Diffusion Models</span>
+            <span class="skill-tag">RAG Systems</span>
+            <span class="skill-tag">TTS / ASR</span>
+            <span class="skill-tag">YOLO</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+            Engineering Tools
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">FastAPI</span>
+            <span class="skill-tag">Gradio</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            Research Skills
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Academic Writing</span>
+            <span class="skill-tag">Literature Review</span>
+            <span class="skill-tag">Experimental Design</span>
+            <span class="skill-tag">Team Leadership</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Languages
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag primary">Vietnamese (Native)</span>
+            <span class="skill-tag primary">English (Professional)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title reveal">Get In Touch</h2>
+      <p class="section-subtitle reveal">
+        I am actively seeking PhD opportunities in Computer Vision and Generative AI.<br/>
+        I would love to discuss potential research collaborations.
+      </p>
+      <div class="contact-grid">
+        <a href="mailto:namhai1810k2003@gmail.com" class="contact-card reveal" id="contact-email">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </div>
+          <div class="contact-info">
+            <p class="contact-label">Email</p>
+            <p class="contact-value">namhai1810k2003@gmail.com</p>
+          </div>
+        </a>
+        <a href="https://scholar.google.com/citations?view_op=search_authors&mauthors=Nguyen+Nam+Hai+PTIT" target="_blank" rel="noopener" class="contact-card reveal" id="contact-scholar">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <div class="contact-info">
+            <p class="contact-label">Google Scholar</p>
+            <p class="contact-value">Nguyen Nam Hai</p>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/namhai1810/" target="_blank" rel="noopener" class="contact-card reveal" id="contact-linkedin">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </div>
+          <div class="contact-info">
+            <p class="contact-label">LinkedIn</p>
+            <p class="contact-value">linkedin.com/in/namhai1810</p>
+          </div>
+        </a>
+        <a href="tel:+84358689835" class="contact-card reveal" id="contact-phone">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.72 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.63 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.63a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div class="contact-info">
+            <p class="contact-label">Phone</p>
+            <p class="contact-value">(+84) 358 689 835</p>
+          </div>
+        </a>
+        <a href="assets/CV_Nguyen_Nam_Hai.pdf" download class="contact-card reveal" id="contact-cv">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          </div>
+          <div class="contact-info">
+            <p class="contact-label">Curriculum Vitae</p>
+            <p class="contact-value">Download PDF</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Nguyen Nam Hai. Built for PhD applications.</p>
+      <p class="footer-sub">Posts &amp; Telecommunications Institute of Technology · NAVER AI Lab · Rikkeisoft</p>
+    </div>
+  </footer>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <div id="lightbox" class="lightbox">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+    <div class="lightbox-bg" id="lightbox-bg"></div>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
