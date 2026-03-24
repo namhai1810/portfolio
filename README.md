@@ -2,7 +2,7 @@
 
 > PhD Applicant · AI Research Engineer · Computer Vision & Generative Models
 
-Live portfolio: **[your-username.github.io](https://your-username.github.io)**
+Live portfolio: **[https://namhai1810.github.io/portfolio/](https://namhai1810.github.io/portfolio/)**
 
 ---
 
