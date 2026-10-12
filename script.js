@@ -5,10 +5,10 @@
 // ── Typed text effect ──────────────────────────────────────
 const typedPhrases = [
   'Computer Vision',
-  'Generative Models',
+  'Vision-Language Models',
+  'Generative AI',
   'Multimodal AI Systems',
-  'Human-Centric AI',
-  'Neural Radiance Fields',
+  'Real-Time 360° Vision',
 ];
 let phraseIndex = 0, charIndex = 0, isDeleting = false;
 const typedEl = document.getElementById('typed-text');

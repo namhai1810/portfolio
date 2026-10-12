@@ -1,6 +1,6 @@
-# Nguyen Nam Hai — Academic Portfolio
+# Nguyen Nam Hai — AI Research Portfolio
 
-> PhD Applicant · AI Research Engineer · Computer Vision & Generative Models
+> AI Researcher · Computer Vision · Vision-Language Models · Generative AI · Multimodal Systems
 
 Live portfolio: **[https://namhai1810.github.io/portfolio/](https://namhai1810.github.io/portfolio/)**
 
